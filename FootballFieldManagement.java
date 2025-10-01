@@ -12,7 +12,7 @@ import java.util.ArrayList;
 import java.util.Locale;
 import static javax.swing.WindowConstants.EXIT_ON_CLOSE;
 
-public class FootballFieldManagement extends JFrame {  // đổi tên class
+public class FootballFieldManagement extends JFrame { 
 
     enum FieldType {
         FIVE_A_SIDE, SEVEN_A_SIDE
@@ -75,13 +75,13 @@ public class FootballFieldManagement extends JFrame {  // đổi tên class
     private final NumberFormat vnd = NumberFormat.getCurrencyInstance(new Locale("vi", "VN"));
 
     public FootballFieldManagement() {
-        super("Football Field Management");  // title GUI
+        super("Football Field Management");  
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(1050, 700);
         setLocationRelativeTo(null);
         setLayout(new BorderLayout(10, 10));
 
-        // Table
+
         tableModel = new DefaultTableModel(new Object[]{"ID", "Name", "Type", "Available", "Price/hr (VND)"}, 0) {
             @Override
             public boolean isCellEditable(int row, int col) {
